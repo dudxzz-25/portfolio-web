@@ -2,6 +2,39 @@
 
 [![CI](https://github.com/dudxzz-25/portfolio-web/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/portfolio-web/actions/workflows/ci.yml)
 
+**Data & BI Developer | Python · SQL · Power BI · API Integration · Automation**
+
+A responsive bilingual portfolio of 12 technical case studies across business intelligence, ETL, data engineering, predictive analytics and software development.
+
+[English portfolio](https://dudxzz-25.github.io/portfolio-web/) · [Português](https://dudxzz-25.github.io/portfolio-web/pt-br.html) · [GitHub profile](https://github.com/dudxzz-25)
+
+## Services and selected work
+
+- Interactive reporting and BI: [Retail Sales Analytics](https://github.com/dudxzz-25/retail-sales-analytics-powerbi).
+- API-backed analytics: [LogiSense AI](https://github.com/dudxzz-25/logisense-ai).
+- ETL and SQL: [DataFlow Analytics](https://github.com/dudxzz-25/dataflow-analytics) and [E-commerce Data Warehouse](https://github.com/dudxzz-25/ecommerce-datawarehouse).
+- Forecasting and segmentation: [DemandForecast AI](https://github.com/dudxzz-25/demandforecast-ai) and [Customer Intelligence](https://github.com/dudxzz-25/customer-intelligence).
+
+## Run locally
+
+```bash
+python -m http.server 8000
+```
+
+Open http://localhost:8000 for English, or http://localhost:8000/pt-br.html for Portuguese. Both pages share the same project catalog, category filters, styles and theme preference. No build step is required.
+
+**Stack:** HTML, CSS, vanilla JavaScript, GitHub Pages.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
+# Eduardo Data Portfolio
+
+[![CI](https://github.com/dudxzz-25/portfolio-web/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/portfolio-web/actions/workflows/ci.yml)
+
 <p align="center">
   Portfólio de projetos em <strong>Data Analytics, Business Intelligence, Inteligência Artificial, Engenharia de Dados e Software</strong>.
 </p>
