@@ -2,6 +2,8 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfólio de Eduardo de Toledo Dias — projetos em Data Analytics, Business Intelligence, Python, SQL, Power BI, IA e software.">
   <meta name="author" content="Eduardo de Toledo Dias">
@@ -51,10 +53,10 @@
           <h2>Trabalhos selecionados</h2>
         </div>
         <div id="filters" aria-label="Filtrar projetos">
-          <button class="active" type="button" data-filter="all">Todos</button>
-          <button type="button" data-filter="data">Dados</button>
-          <button type="button" data-filter="ai">IA</button>
-          <button type="button" data-filter="dev">Dev</button>
+          <button class="active" type="button" aria-pressed="true" data-filter="all">Todos</button>
+          <button type="button" aria-pressed="false" data-filter="data">Dados</button>
+          <button type="button" aria-pressed="false" data-filter="ai">IA</button>
+          <button type="button" aria-pressed="false" data-filter="dev">Dev</button>
         </div>
       </div>
       <div id="grid"></div>

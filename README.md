@@ -119,3 +119,7 @@ portfolio-web/
 💼 https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/  
 💻 https://github.com/dudxzz-25  
 🌐 https://dudxzz-25.github.io/portfolio-web/
+
+## Segurança, qualidade e reprodução
+
+Site estático sem backend ou coleta de dados de visitantes pela aplicação. A política CSP restringe recursos à própria origem; os links externos abrem com noopener/noreferrer. O tema é armazenado localmente quando disponível. Teste filtros, teclado, navegação e modo claro/escuro.
