@@ -28,6 +28,21 @@ const repositories = {
   '12':'minidb-c'
 };
 
+const englishDescriptions = {
+  "10": "Responsive Kanban board with browser-local task persistence.",
+  "11": "Object-oriented banking simulation with CSV persistence.",
+  "12": "Command-line binary record storage written in C.",
+  "01": "Logistics analytics with 12,000 synthetic deliveries, a REST API and delivery-delay risk prediction.",
+  "02": "Power BI dashboards for revenue, profit, customers and commercial targets.",
+  "03": "Retail analytics with PostgreSQL, demand forecasting, recommendations and reporting.",
+  "04": "ETL pipeline for cleaning, validating and loading data into SQL.",
+  "05": "RFM and K-Means customer segmentation for CRM analysis.",
+  "06": "Product demand forecasting with historical lags, baseline and model comparison.",
+  "07": "Star schema, dimensional ETL and analytical SQL queries.",
+  "08": "Transaction risk classification with rare-event evaluation metrics.",
+  "09": "Explainable resume and job description matching with NLP and Flask."
+};
+const isEnglish = document.documentElement.lang.toLowerCase().startsWith('en');
 const grid = document.querySelector('#grid');
 
 function render(filter = 'all') {
@@ -37,9 +52,9 @@ function render(filter = 'all') {
     return `
       <a class="project" href="https://github.com/dudxzz-25/${repositoryName}" target="_blank" rel="noopener noreferrer">
         <div>
-          <span class="num">PROJECT ${project[0]}</span>
+          <span class="num">${isEnglish ? 'PROJECT' : 'PROJETO'} ${project[0]}</span>
           <h3>${project[1]}</h3>
-          <p>${project[2]}</p>
+          <p>${isEnglish ? englishDescriptions[project[0]] : project[2]}</p>
         </div>
         <div class="tags">${project[3].map(tag => `<span>${tag}</span>`).join('')}</div>
       </a>

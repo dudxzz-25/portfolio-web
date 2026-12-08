@@ -2,6 +2,43 @@
 
 [![CI](https://github.com/dudxzz-25/portfolio-web/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/portfolio-web/actions/workflows/ci.yml)
 
+**Data & BI Developer | Python · SQL · Power BI · API Integration · Automation**
+
+A responsive bilingual portfolio of 12 technical case studies across business intelligence, ETL, data engineering, predictive analytics and software development.
+
+[English portfolio](https://dudxzz-25.github.io/portfolio-web/) · [Português](https://dudxzz-25.github.io/portfolio-web/pt-br.html) · [GitHub profile](https://github.com/dudxzz-25)
+
+## Services and selected work
+
+- Interactive reporting and BI: [Retail Sales Analytics](https://github.com/dudxzz-25/retail-sales-analytics-powerbi).
+- API-backed analytics: [LogiSense AI](https://github.com/dudxzz-25/logisense-ai).
+- ETL and SQL: [DataFlow Analytics](https://github.com/dudxzz-25/dataflow-analytics) and [E-commerce Data Warehouse](https://github.com/dudxzz-25/ecommerce-datawarehouse).
+- Forecasting and segmentation: [DemandForecast AI](https://github.com/dudxzz-25/demandforecast-ai) and [Customer Intelligence](https://github.com/dudxzz-25/customer-intelligence).
+
+## Run locally
+
+```bash
+python -m http.server 8000
+```
+
+Open http://localhost:8000 for English, or http://localhost:8000/pt-br.html for Portuguese. Both pages share the same project catalog, category filters, styles and theme preference. No build step is required.
+
+**Stack:** HTML, CSS, vanilla JavaScript, GitHub Pages.
+
+### Security and accessibility
+
+Both static pages restrict resources to their own origin through a Content Security Policy. External links use noopener/noreferrer; theme preferences are stored locally when available. Category filters expose their selected state to assistive technologies. Check navigation, keyboard operation, filters and light/dark themes in both languages.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
+# Eduardo Data Portfolio
+
+[![CI](https://github.com/dudxzz-25/portfolio-web/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/portfolio-web/actions/workflows/ci.yml)
+
 <p align="center">
   Portfólio de projetos em <strong>Data Analytics, Business Intelligence, Inteligência Artificial, Engenharia de Dados e Software</strong>.
 </p>
@@ -120,6 +157,7 @@ portfolio-web/
 💻 https://github.com/dudxzz-25  
 🌐 https://dudxzz-25.github.io/portfolio-web/
 
+
 ## Segurança, qualidade e reprodução
 
-Site estático sem backend ou coleta de dados de visitantes pela aplicação. A política CSP restringe recursos à própria origem; os links externos abrem com noopener/noreferrer. O tema é armazenado localmente quando disponível. Teste filtros, teclado, navegação e modo claro/escuro.
+Site estático sem backend ou coleta de dados de visitantes pela aplicação. A política CSP restringe recursos à própria origem nas duas versões; os links externos abrem com noopener/noreferrer. O tema é armazenado localmente quando disponível. Teste filtros, teclado, navegação e modo claro/escuro em ambas as línguas.

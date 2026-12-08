@@ -495,3 +495,10 @@ button:focus-visible {
     flex-wrap: wrap;
   }
 }
+
+/* Language navigation and longer translated labels */
+.hero-actions { flex-wrap: wrap; }
+@media (max-width: 480px) {
+  nav div { gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+  nav div > a { font-size: 13px; }
+}

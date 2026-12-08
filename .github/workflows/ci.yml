@@ -15,4 +15,14 @@ jobs:
       - name: Check JavaScript syntax
         run: node --check assets/app.js
       - name: Check required site files
-        run: test -f index.html && test -f assets/style.css && test -f README.md
+        run: test -f index.html && test -f pt-br.html && test -f assets/style.css && test -f README.md
+      - name: Check bilingual accessibility and navigation
+        run: |
+          grep -q '<html lang="en">' index.html
+          grep -q '<html lang="pt-BR">' pt-br.html
+          grep -q 'href="pt-br.html"' index.html
+          grep -q 'href="index.html"' pt-br.html
+          for page in index.html pt-br.html; do
+            grep -q 'Content-Security-Policy' "$page"
+            test "$(grep -c 'aria-pressed=' "$page")" -eq 4
+          done
