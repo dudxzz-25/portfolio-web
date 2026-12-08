@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Eduardo de Toledo Dias — data analytics, business intelligence, Python, SQL, Power BI, API integration and automation portfolio.">
   <meta name="author" content="Eduardo de Toledo Dias">
@@ -50,10 +52,10 @@
           <h2>Selected case studies</h2>
         </div>
         <div id="filters" aria-label="Filter projects">
-          <button class="active" type="button" data-filter="all">All</button>
-          <button type="button" data-filter="data">Data</button>
-          <button type="button" data-filter="ai">AI</button>
-          <button type="button" data-filter="dev">Dev</button>
+          <button class="active" type="button" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" aria-pressed="false" data-filter="data">Data</button>
+          <button type="button" aria-pressed="false" data-filter="ai">AI</button>
+          <button type="button" aria-pressed="false" data-filter="dev">Dev</button>
         </div>
       </div>
       <div id="grid"></div>

@@ -25,6 +25,10 @@ Open http://localhost:8000 for English, or http://localhost:8000/pt-br.html for 
 
 **Stack:** HTML, CSS, vanilla JavaScript, GitHub Pages.
 
+### Security and accessibility
+
+Both static pages restrict resources to their own origin through a Content Security Policy. External links use noopener/noreferrer; theme preferences are stored locally when available. Category filters expose their selected state to assistive technologies. Check navigation, keyboard operation, filters and light/dark themes in both languages.
+
 [Leia a documentação em português](#português-brasil)
 
 ---
@@ -152,3 +156,8 @@ portfolio-web/
 💼 https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/  
 💻 https://github.com/dudxzz-25  
 🌐 https://dudxzz-25.github.io/portfolio-web/
+
+
+## Segurança, qualidade e reprodução
+
+Site estático sem backend ou coleta de dados de visitantes pela aplicação. A política CSP restringe recursos à própria origem nas duas versões; os links externos abrem com noopener/noreferrer. O tema é armazenado localmente quando disponível. Teste filtros, teclado, navegação e modo claro/escuro em ambas as línguas.

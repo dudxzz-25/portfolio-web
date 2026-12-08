@@ -66,17 +66,18 @@ document.querySelectorAll('#filters button').forEach(button => {
   button.onclick = () => {
     document.querySelectorAll('#filters button').forEach(item => item.classList.remove('active'));
     button.classList.add('active');
+    document.querySelectorAll('#filters button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     render(button.dataset.filter);
   };
 });
 
 document.querySelector('#theme').onclick = () => {
   document.body.classList.toggle('dark');
-  localStorage.setItem('portfolio.theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+  try { localStorage.setItem('portfolio.theme', document.body.classList.contains('dark') ? 'dark' : 'light'); } catch { /* Theme still works without storage. */ }
 };
 
-if (localStorage.getItem('portfolio.theme') === 'dark') {
-  document.body.classList.add('dark');
-}
+try {
+  if (localStorage.getItem('portfolio.theme') === 'dark') document.body.classList.add('dark');
+} catch { /* Storage can be disabled. */ }
 
 render();
